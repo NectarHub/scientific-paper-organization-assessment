@@ -1,12 +1,22 @@
-from flask import Flask
+from app import create_app, db
 
-app = Flask(__name__)
+app = create_app()
 
-@app.route("/")
-def home():
-    return {
-        "message": "Scientific Paper Review System is running"
-    }
+@app.route("/test-db")
+def test_db():
+    try:
+        db.session.execute(db.text("SELECT 1"))
+
+        return {
+            "status": "success",
+            "message": "Database connection is working!"
+        }
+
+    except Exception as e:
+        return {
+            "status": "error",
+            "message": str(e)
+        }, 500
 
 if __name__ == "__main__":
     app.run(debug=True)
