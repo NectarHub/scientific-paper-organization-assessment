@@ -1,0 +1,14 @@
+[project]
+name = "scientific-paper-organization-assessment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.1.3",
+    "flask-sqlalchemy>=3.1.1",
+    "pymupdf>=2.2",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "reportlab>=5.1.3",
+]

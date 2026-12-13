@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Environment variables
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Database
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files
+storage/uploads/*
+storage/reports/*
+
+# Keep empty directories
+!storage/uploads/.gitkeep
+!storage/reports/.gitkeep
