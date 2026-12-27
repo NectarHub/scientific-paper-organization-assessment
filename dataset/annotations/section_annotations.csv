@@ -1,0 +1,13 @@
+paper_id,section_id,original_heading,normalized_category,section_level,start_page,end_page,order_index,presence_status,annotator_id,notes
+p001,S001,Abstract,Abstract,1,2,2,1,present,Wutyi,Abstract section
+p002,S002,I. Introduction,Introduction,1,2,3,2,present,Wutyi,Main introduction
+p003,S003,II. Related Work,Literature Review,1,3,4,3,present,Wutyi,Reviews previous research
+p004,S004,III. Access Control Protocols for Wireless Networks,Other,1,4,8,4,present,Wutyi,Technical design and protocol analysis
+p005,S005,A. System Settings and Security,Other,2,4,4,5,present,Wutyi,Subsection of Section III
+p006,S006,B. The Lancaster Access Control Protocol,Other,2,4,5,6,present,Wutyi,Analysis of an existing protocol
+p007,S007,C. Our Access Control Protocol,Other,2,6,7,7,present,Wutyi,Description of proposed protocol
+p008,S008,D. Security Analysis of Our Protocol,Other,2,7,8,8,present,Wutyi,Security analysis
+p009,S009,E. Performance Evaluation of Our Protocol,Results,2,8,8,9,present,Wutyi,Performance evaluation and measured overhead
+p010,S010,IV. Conclusions,Conclusion,1,8,8,10,present,Wutyi,Concllusions
+p011,S011,References,References,1,8,9,11,present,Wutyi,Reference list
+p012,S012,,Discussion,1,,,,absent,Wutyi,No explict Discussion heading
