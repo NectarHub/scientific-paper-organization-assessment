@@ -258,3 +258,6 @@ storage/reports/*
 # Keep empty directories
 !storage/uploads/.gitkeep
 !storage/reports/.gitkeep
+
+# Raw scientific papers
+dataset/raw_data/*.pdf
